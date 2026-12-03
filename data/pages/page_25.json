@@ -2,7 +2,7 @@
   "page": 25,
   "per_page": 50,
   "total_pages": 25,
-  "total_items": 1211,
+  "total_items": 1215,
   "items": [
     {
       "id": "alkafeel_31172",
@@ -190,6 +190,74 @@
       "height": 667,
       "date_added": "2026-12-01T20:15:46Z",
       "sha256": "0a0aad9cf1a587a215ba81a087a41ee78751bc331b2a352b00671842744c7eca"
+    },
+    {
+      "id": "alkafeel_31257",
+      "title": "أجواء المطر في باب القبلة",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/2ccaae46-42b8-499f-8ed7-940aa9f5ab23.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/2ccaae46-42b8-499f-8ed7-940aa9f5ab23.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/2ccaae46-42b8-499f-8ed7-940aa9f5ab23.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 4423,
+      "height": 2949,
+      "date_added": "2026-12-03T01:26:19Z",
+      "sha256": "575ccdef9fe35acdea816d436d6472e9b6d2f65fe9a4831b8ec895d484323dda"
+    },
+    {
+      "id": "alkafeel_31235",
+      "title": "بين غيث السماء وكرم الكفيل/ بين الحرامين",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/7d13fc0c-2377-41e1-9f0c-f8b2aeffcbb8.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/7d13fc0c-2377-41e1-9f0c-f8b2aeffcbb8.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/7d13fc0c-2377-41e1-9f0c-f8b2aeffcbb8.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 4895,
+      "height": 3263,
+      "date_added": "2026-12-03T01:26:19Z",
+      "sha256": "03ead5f55eff4dc113618a1325ed76d03558e871b46a5e2cc755a4f4653d57c8"
+    },
+    {
+      "id": "alkafeel_31230",
+      "title": "الغيث الان في كربلاء",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/3ac5ab55-2972-4a39-985b-a5af360ae3eb.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/3ac5ab55-2972-4a39-985b-a5af360ae3eb.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/3ac5ab55-2972-4a39-985b-a5af360ae3eb.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 6720,
+      "height": 4480,
+      "date_added": "2026-12-03T01:26:19Z",
+      "sha256": "6cd85e1dcf923f8bf709d39358ab1bc7806855cf2785d7d8ed09adcbbc10f4f2"
+    },
+    {
+      "id": "alkafeel_31223",
+      "title": "يا حسين",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/9ec64cc2-18b2-478a-84ef-5519b91ab0b4.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/9ec64cc2-18b2-478a-84ef-5519b91ab0b4.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/9ec64cc2-18b2-478a-84ef-5519b91ab0b4.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 6720,
+      "height": 4480,
+      "date_added": "2026-12-03T01:26:19Z",
+      "sha256": "60480ac4c79cedb13018e564725e7936ef956f7908cd18eec811e683c4870e48"
     }
   ]
 }

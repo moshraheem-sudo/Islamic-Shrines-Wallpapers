@@ -1,7 +1,7 @@
 {
   "category": "العتبة العباسية المقدسة",
   "slug": "abbasi",
-  "total_items": 83,
+  "total_items": 86,
   "items": [
     {
       "id": "alkafeel_30986",
@@ -1413,6 +1413,57 @@
       "height": 6000,
       "date_added": "2026-12-01T20:15:28Z",
       "sha256": "77ffc71fc3174fec9335563b49c39b4537826bcf4132c36b1f27f23f1a0075cc"
+    },
+    {
+      "id": "alkafeel_31257",
+      "title": "أجواء المطر في باب القبلة",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/2ccaae46-42b8-499f-8ed7-940aa9f5ab23.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/2ccaae46-42b8-499f-8ed7-940aa9f5ab23.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/2ccaae46-42b8-499f-8ed7-940aa9f5ab23.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 4423,
+      "height": 2949,
+      "date_added": "2026-12-03T01:26:19Z",
+      "sha256": "575ccdef9fe35acdea816d436d6472e9b6d2f65fe9a4831b8ec895d484323dda"
+    },
+    {
+      "id": "alkafeel_31235",
+      "title": "بين غيث السماء وكرم الكفيل/ بين الحرامين",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/7d13fc0c-2377-41e1-9f0c-f8b2aeffcbb8.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/7d13fc0c-2377-41e1-9f0c-f8b2aeffcbb8.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/7d13fc0c-2377-41e1-9f0c-f8b2aeffcbb8.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 4895,
+      "height": 3263,
+      "date_added": "2026-12-03T01:26:19Z",
+      "sha256": "03ead5f55eff4dc113618a1325ed76d03558e871b46a5e2cc755a4f4653d57c8"
+    },
+    {
+      "id": "alkafeel_31230",
+      "title": "الغيث الان في كربلاء",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/3ac5ab55-2972-4a39-985b-a5af360ae3eb.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/3ac5ab55-2972-4a39-985b-a5af360ae3eb.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/3ac5ab55-2972-4a39-985b-a5af360ae3eb.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 6720,
+      "height": 4480,
+      "date_added": "2026-12-03T01:26:19Z",
+      "sha256": "6cd85e1dcf923f8bf709d39358ab1bc7806855cf2785d7d8ed09adcbbc10f4f2"
     }
   ]
 }
