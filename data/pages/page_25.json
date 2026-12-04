@@ -2,7 +2,7 @@
   "page": 25,
   "per_page": 50,
   "total_pages": 25,
-  "total_items": 1215,
+  "total_items": 1217,
   "items": [
     {
       "id": "alkafeel_31172",
@@ -258,6 +258,40 @@
       "height": 4480,
       "date_added": "2026-12-03T01:26:19Z",
       "sha256": "60480ac4c79cedb13018e564725e7936ef956f7908cd18eec811e683c4870e48"
+    },
+    {
+      "id": "alkafeel_31289",
+      "title": "يا عباس، جيناك وما خاب الظن",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/e211791f-42fd-4dd9-840a-cd56bda9e165.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/e211791f-42fd-4dd9-840a-cd56bda9e165.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/e211791f-42fd-4dd9-840a-cd56bda9e165.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 2560,
+      "height": 1706,
+      "date_added": "2026-12-04T03:48:32Z",
+      "sha256": "8c59e443986e67773b1ea14ddcc16c73ff24fe8efc6c906a2a06030655fa57ed"
+    },
+    {
+      "id": "alkafeel_31285",
+      "title": "العتبة العباسية المقدسة ٢٠٢٦/١٢/٢",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/2159ac25-92a5-4791-8855-abee4551ab55.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/2159ac25-92a5-4791-8855-abee4551ab55.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/2159ac25-92a5-4791-8855-abee4551ab55.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 6636,
+      "height": 4424,
+      "date_added": "2026-12-04T03:48:32Z",
+      "sha256": "33d9d21f66e6e4a08938acd10b7dce0608229b39c3f6d159fbfaa1d68b1a146c"
     }
   ]
 }
