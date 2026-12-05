@@ -1,7 +1,7 @@
 {
   "category": "العتبة الحسينية المقدسة",
   "slug": "hussaini",
-  "total_items": 72,
+  "total_items": 75,
   "items": [
     {
       "id": "alkafeel_30950",
@@ -1226,6 +1226,57 @@
       "height": 4480,
       "date_added": "2026-12-03T01:26:19Z",
       "sha256": "60480ac4c79cedb13018e564725e7936ef956f7908cd18eec811e683c4870e48"
+    },
+    {
+      "id": "alkafeel_31169",
+      "title": "السلام عليك يا سيدة نساء العالمين",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/35543dfd-4284-4e14-90e0-94f3d2e599a3.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/35543dfd-4284-4e14-90e0-94f3d2e599a3.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/35543dfd-4284-4e14-90e0-94f3d2e599a3.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 6720,
+      "height": 4480,
+      "date_added": "2026-12-05T11:25:01Z",
+      "sha256": "4e7a25636bbd55a79e81b2ed1032bb111ecd3f165994dbb8f5fefc93cb242bab"
+    },
+    {
+      "id": "alkafeel_31194",
+      "title": "العتبة الحسينية المقدسة",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/0e4cda28-64fe-4aa0-88f2-a7d41ec1bde1.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/0e4cda28-64fe-4aa0-88f2-a7d41ec1bde1.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/0e4cda28-64fe-4aa0-88f2-a7d41ec1bde1.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 5298,
+      "height": 3532,
+      "date_added": "2026-12-05T11:25:01Z",
+      "sha256": "b0db6548dae26640db05312c598b3b014ad9d8d40489bfff398dc7ce5340e59a"
+    },
+    {
+      "id": "alkafeel_31224",
+      "title": "يا حسين",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/806e3662-2ef3-4cba-872d-f805aaf63919.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/806e3662-2ef3-4cba-872d-f805aaf63919.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/806e3662-2ef3-4cba-872d-f805aaf63919.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 6488,
+      "height": 4328,
+      "date_added": "2026-12-05T11:25:01Z",
+      "sha256": "58ef86e0645b89df6285dbcd0a3a40d245727d55719527ef6c8b844d31b87df7"
     }
   ]
 }
