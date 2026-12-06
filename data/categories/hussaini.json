@@ -1,7 +1,7 @@
 {
   "category": "العتبة الحسينية المقدسة",
   "slug": "hussaini",
-  "total_items": 75,
+  "total_items": 76,
   "items": [
     {
       "id": "alkafeel_30950",
@@ -1277,6 +1277,23 @@
       "height": 4328,
       "date_added": "2026-12-05T11:25:01Z",
       "sha256": "58ef86e0645b89df6285dbcd0a3a40d245727d55719527ef6c8b844d31b87df7"
+    },
+    {
+      "id": "alkafeel_31313",
+      "title": "السلام عليك يا أبا الشهداء",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/3300a6d4-a06f-4028-911d-c7ffa6e97e76.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/3300a6d4-a06f-4028-911d-c7ffa6e97e76.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/3300a6d4-a06f-4028-911d-c7ffa6e97e76.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 1208,
+      "height": 864,
+      "date_added": "2026-12-06T11:15:37Z",
+      "sha256": "49277f2b3de1ad563b6751dbc846ac633a0fe003348ba4216f375a3653acf723"
     }
   ]
 }
