@@ -1,7 +1,7 @@
 {
   "category": "العتبة العباسية المقدسة",
   "slug": "abbasi",
-  "total_items": 99,
+  "total_items": 100,
   "items": [
     {
       "id": "alkafeel_30986",
@@ -1685,6 +1685,23 @@
       "height": 2341,
       "date_added": "2026-12-05T11:25:01Z",
       "sha256": "2d632217887455870febd60e5ea29893c388157c3208b17e76149b83e661c581"
+    },
+    {
+      "id": "alkafeel_31331",
+      "title": "تتجلّى في الصورة علاقة المحبّة والوفاء حيث تمتزج كلمات الزيارة بلمسات اليد على الشبّاك المبارك في لحظة تختصر شوق القلوب وصدق الانتماء\n\nكربلاء المقدسة/العراق",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/8a6d125e-fc27-4196-85a8-576af17e9db7.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/8a6d125e-fc27-4196-85a8-576af17e9db7.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/8a6d125e-fc27-4196-85a8-576af17e9db7.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 4486,
+      "height": 3174,
+      "date_added": "2026-12-07T12:29:54Z",
+      "sha256": "ca8e99d3046a4f7c8d228e6494319626a54c263b4f8a38c6e0bb11ae65639770"
     }
   ]
 }
