@@ -1,7 +1,7 @@
 {
   "category": "العتبة العباسية المقدسة",
   "slug": "abbasi",
-  "total_items": 102,
+  "total_items": 105,
   "items": [
     {
       "id": "alkafeel_30986",
@@ -1736,6 +1736,57 @@
       "height": 2704,
       "date_added": "2026-12-08T13:51:35Z",
       "sha256": "be3bceddfe77e276682d388c90d9c29f326a74b6703407922cc9179505f56c36"
+    },
+    {
+      "id": "alkafeel_31407",
+      "title": "عند باب قبلة المولى ابي الفضل العباس عليه السلام، تتأمل العيون هيبة المكان، وتناجي القلوب صاحب الوفاء\n\nكربلاء المقدسة/العراق",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/77a2d160-468c-474d-97a4-21887e19d2bc.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/77a2d160-468c-474d-97a4-21887e19d2bc.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/77a2d160-468c-474d-97a4-21887e19d2bc.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 6000,
+      "height": 4000,
+      "date_added": "2026-12-09T15:50:15Z",
+      "sha256": "93937b7afa9343b02f94ce96ef6b040fb7e7505b006e1eb3322cf23f8514a4eb"
+    },
+    {
+      "id": "alkafeel_31359",
+      "title": "تتجلى قبة مرقد أبي الفضل العباس (عليه السلام) ومنائره الشامخة في لقطة فنية توثق جمال العمارة الإسلامية، وتبرز تفاصيلها بوضوح تحت سماء صافية.\n\nكربلاء المقدسة / العراق",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/1116f899-2042-451c-993f-dda9d7cf11b3.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/1116f899-2042-451c-993f-dda9d7cf11b3.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/1116f899-2042-451c-993f-dda9d7cf11b3.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 5639,
+      "height": 3172,
+      "date_added": "2026-12-09T15:50:15Z",
+      "sha256": "b227dd5a014ce27fe93e0233f1c5cb70b94bc363c083033a589e4a6e477e0c5b"
+    },
+    {
+      "id": "alkafeel_31397",
+      "title": "بين بريق الثريا وعبرة القربة، يسطع نور أبي الفضل (عليه السلام) في القلوب - كربلاء المقدسة - الثلاثاء 8-12-2026",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/b50d087a-1943-4869-9a43-553de382111b.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/b50d087a-1943-4869-9a43-553de382111b.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/b50d087a-1943-4869-9a43-553de382111b.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 5761,
+      "height": 3843,
+      "date_added": "2026-12-09T15:50:15Z",
+      "sha256": "2dbfc39aa88e665463c07b2cc59350dc62ee4ba3d3470faa329fc024a426e675"
     }
   ]
 }
