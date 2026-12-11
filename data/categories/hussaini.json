@@ -1,7 +1,7 @@
 {
   "category": "العتبة الحسينية المقدسة",
   "slug": "hussaini",
-  "total_items": 76,
+  "total_items": 78,
   "items": [
     {
       "id": "alkafeel_30950",
@@ -1294,6 +1294,40 @@
       "height": 864,
       "date_added": "2026-12-06T11:15:37Z",
       "sha256": "49277f2b3de1ad563b6751dbc846ac633a0fe003348ba4216f375a3653acf723"
+    },
+    {
+      "id": "alkafeel_31463",
+      "title": "أجواء إيمانية تشهدها منطقة بين الحرمين الشريفين في ليلة الرغائب، أول ليلة جمعة من شهر رجب الأصب، مع توافد الزائرين لإحياء هذه الليلة المباركة في رحاب العتبتين الحسينية والعباسية المقدستين.\n\nكربلاء المقدسة / العراق",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/355b6d5d-7450-410c-9d3e-10bee85012f3.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/355b6d5d-7450-410c-9d3e-10bee85012f3.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/355b6d5d-7450-410c-9d3e-10bee85012f3.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 1600,
+      "height": 1066,
+      "date_added": "2026-12-11T18:55:41Z",
+      "sha256": "7dd090a2be5ff12373862e723a2d27d19404d8e9dae7d2ff9bff714fa62aea5a"
+    },
+    {
+      "id": "alkafeel_31460",
+      "title": "تشهد منطقة بين الحرمين الشريفين في ليلة الجمعة توافد أعداد كبيرة من الزائرين، وسط أجواء إيمانية وحركة متواصلة لإحياء ليلة الزيارة في رحاب العتبتين المقدستين.\n\nكربلاء المقدسة / العراق",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/4bed020b-ac65-4079-8271-4a2ccd693870.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/4bed020b-ac65-4079-8271-4a2ccd693870.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/4bed020b-ac65-4079-8271-4a2ccd693870.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 1600,
+      "height": 1066,
+      "date_added": "2026-12-11T18:55:41Z",
+      "sha256": "9858e07122450a0b75e61ebbb2b66d02de1eea5f5a72473047bf9a4aa3e230af"
     }
   ]
 }
