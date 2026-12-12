@@ -10,7 +10,7 @@
     {
       "category": "العتبة العسكرية المقدسة",
       "slug": "askari",
-      "count": 209,
+      "count": 211,
       "file": "categories/askari.json"
     },
     {
@@ -22,13 +22,13 @@
     {
       "category": "العتبة العباسية المقدسة",
       "slug": "abbasi",
-      "count": 117,
+      "count": 120,
       "file": "categories/abbasi.json"
     },
     {
       "category": "العتبة الحسينية المقدسة",
       "slug": "hussaini",
-      "count": 78,
+      "count": 79,
       "file": "categories/hussaini.json"
     },
     {

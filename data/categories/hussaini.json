@@ -1,7 +1,7 @@
 {
   "category": "العتبة الحسينية المقدسة",
   "slug": "hussaini",
-  "total_items": 78,
+  "total_items": 79,
   "items": [
     {
       "id": "alkafeel_30950",
@@ -1328,6 +1328,23 @@
       "height": 1066,
       "date_added": "2026-12-11T18:55:41Z",
       "sha256": "9858e07122450a0b75e61ebbb2b66d02de1eea5f5a72473047bf9a4aa3e230af"
+    },
+    {
+      "id": "alkafeel_31511",
+      "title": "الغيوم وحركة الطائر في الأفق الصورة هدوءا وجمالا لتختزل لحظة من السكينة والروحانية في رحاب كربلاء المقدسة.",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/ef0aecdc-b50e-4613-9fe8-7a85796a3cf9.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/ef0aecdc-b50e-4613-9fe8-7a85796a3cf9.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/ef0aecdc-b50e-4613-9fe8-7a85796a3cf9.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 5339,
+      "height": 3559,
+      "date_added": "2026-12-12T17:37:04Z",
+      "sha256": "a6c1ec5a6395f055ac10b169a7b1a86eeb82cf4ec2466956998912412574bdfe"
     }
   ]
 }

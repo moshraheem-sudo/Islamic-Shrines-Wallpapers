@@ -1,7 +1,7 @@
 {
   "category": "العتبة العسكرية المقدسة",
   "slug": "askari",
-  "total_items": 209,
+  "total_items": 211,
   "items": [
     {
       "id": "wp_af4e64ecd72ddc8a",
@@ -3555,6 +3555,40 @@
       "height": 667,
       "date_added": "2026-12-07T12:30:07Z",
       "sha256": "5faae1cc4ed5d7ce80eeaa6bb20b78e51170607aaf9e7c82b9a47a59e98f2baa"
+    },
+    {
+      "id": "wp_69e318249f50f85f",
+      "title": "العتبة العسكرية المقدسة - لقطة 1",
+      "category": "العتبة العسكرية المقدسة",
+      "shrine": "مرقد الإمامين علي الهادي والحسن العسكري (ع) - سامراء المشرفة",
+      "image_url": "https://raw.githubusercontent.com/moshraheem-sudo/Islamic-Shrines-Wallpapers/main/images/wp_69e318249f50f85f.webp",
+      "thumbnail_url": "https://raw.githubusercontent.com/moshraheem-sudo/Islamic-Shrines-Wallpapers/main/thumbnails/wp_69e318249f50f85f_thumb.webp",
+      "original_url": "https://alaskarian.iq/storage/zYNDeh3k806MfqXK_1797057126.webp",
+      "source_name": "معرض العتبة العسكرية المقدسة الرسمي",
+      "source_page": "https://alaskarian.iq/gallery?id=1",
+      "license": "جميع الحقوق محفوظة للأمانة العامة للعتبة العسكرية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 117082,
+      "width": 1000,
+      "height": 667,
+      "date_added": "2026-12-12T17:37:11Z",
+      "sha256": "69e318249f50f85f6a327992148aecd88775328565d9a699d8b5b75b23047243"
+    },
+    {
+      "id": "wp_f7d9247a0d5eae17",
+      "title": "العتبة العسكرية المقدسة - لقطة 2",
+      "category": "العتبة العسكرية المقدسة",
+      "shrine": "مرقد الإمامين علي الهادي والحسن العسكري (ع) - سامراء المشرفة",
+      "image_url": "https://raw.githubusercontent.com/moshraheem-sudo/Islamic-Shrines-Wallpapers/main/images/wp_f7d9247a0d5eae17.webp",
+      "thumbnail_url": "https://raw.githubusercontent.com/moshraheem-sudo/Islamic-Shrines-Wallpapers/main/thumbnails/wp_f7d9247a0d5eae17_thumb.webp",
+      "original_url": "https://alaskarian.iq/storage/057isyixSMQEkRMp_1797057125.webp",
+      "source_name": "معرض العتبة العسكرية المقدسة الرسمي",
+      "source_page": "https://alaskarian.iq/gallery?id=1",
+      "license": "جميع الحقوق محفوظة للأمانة العامة للعتبة العسكرية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 24960,
+      "width": 1000,
+      "height": 667,
+      "date_added": "2026-12-12T17:37:12Z",
+      "sha256": "f7d9247a0d5eae1789df2975837583168008ec9415938e69700445e009f92005"
     }
   ]
 }
