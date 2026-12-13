@@ -1,7 +1,7 @@
 {
   "category": "العتبة الحسينية المقدسة",
   "slug": "hussaini",
-  "total_items": 79,
+  "total_items": 81,
   "items": [
     {
       "id": "alkafeel_30950",
@@ -1345,6 +1345,40 @@
       "height": 3559,
       "date_added": "2026-12-12T17:37:04Z",
       "sha256": "a6c1ec5a6395f055ac10b169a7b1a86eeb82cf4ec2466956998912412574bdfe"
+    },
+    {
+      "id": "alkafeel_31554",
+      "title": "الغيث في كربلاء الان",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/dde24e00-736b-4e1f-883b-1801741a4ee9.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/dde24e00-736b-4e1f-883b-1801741a4ee9.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/dde24e00-736b-4e1f-883b-1801741a4ee9.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 2890,
+      "height": 4335,
+      "date_added": "2026-12-13T16:55:58Z",
+      "sha256": "84a1c2e3de6b9d9f9706975b22bf7d1f8271bfea282baed7ef6decf6cebfc6b6"
+    },
+    {
+      "id": "alkafeel_31553",
+      "title": "الغيث في كربلاء الان",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/541c5810-e64c-4c24-81bf-a619dab6d203.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/541c5810-e64c-4c24-81bf-a619dab6d203.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/541c5810-e64c-4c24-81bf-a619dab6d203.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 6144,
+      "height": 4096,
+      "date_added": "2026-12-13T16:55:58Z",
+      "sha256": "56c6887a860ef64aeb12532907cda24f14c5be7f4e3cb3b9d422a9ea4e94d707"
     }
   ]
 }
