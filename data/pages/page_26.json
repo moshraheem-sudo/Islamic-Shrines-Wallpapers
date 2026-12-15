@@ -2,7 +2,7 @@
   "page": 26,
   "per_page": 50,
   "total_pages": 26,
-  "total_items": 1282,
+  "total_items": 1285,
   "items": [
     {
       "id": "alkafeel_31362",
@@ -547,6 +547,57 @@
       "height": 4000,
       "date_added": "2026-12-14T18:18:52Z",
       "sha256": "a185389655fc2b251c32a6e662aaf07345a53fd6f3a2a09205219b910a21f7b4"
+    },
+    {
+      "id": "alkafeel_31698",
+      "title": "سرداب موسى الكاظم عليه السلام/ العتبة العباسية المقدسة",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/309f4ad7-8aee-4173-8bc4-202ee123f8c2.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/309f4ad7-8aee-4173-8bc4-202ee123f8c2.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/309f4ad7-8aee-4173-8bc4-202ee123f8c2.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 2840,
+      "height": 5127,
+      "date_added": "2026-12-15T22:29:51Z",
+      "sha256": "611b1d222164d87feb034a431c2cc791495045707edc952e7bb8fa927063d209"
+    },
+    {
+      "id": "alkafeel_31691",
+      "title": "العتبة العباسية المقدسة",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/fda589b8-2572-4f5d-b315-d1ef63b8b814.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/fda589b8-2572-4f5d-b315-d1ef63b8b814.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/fda589b8-2572-4f5d-b315-d1ef63b8b814.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 5472,
+      "height": 3648,
+      "date_added": "2026-12-15T22:29:51Z",
+      "sha256": "34024cf0bfec81873d42d2d526b6bfb64355e50f79ca6381b21959bebfbcbd58"
+    },
+    {
+      "id": "alkafeel_31687",
+      "title": "تَمضي الخُطى في رحابِ الطُّهر، وتبقى في القلبِ حكاياتٌ لا يعلمُها إلا الله / سرداب الامام موسى الكاظم في العتبة العباسية المقدسة",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/e8cbbec5-e730-48f2-9941-828b10518827.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/e8cbbec5-e730-48f2-9941-828b10518827.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/e8cbbec5-e730-48f2-9941-828b10518827.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 4284,
+      "height": 3213,
+      "date_added": "2026-12-15T22:29:51Z",
+      "sha256": "8ecd4201faffef83a0a9810b19acc3f93b579cdbb6291458afcf9648d89d433f"
     }
   ]
 }
