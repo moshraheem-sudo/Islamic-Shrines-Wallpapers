@@ -1,7 +1,7 @@
 {
   "category": "العتبة الحسينية المقدسة",
   "slug": "hussaini",
-  "total_items": 83,
+  "total_items": 84,
   "items": [
     {
       "id": "alkafeel_30950",
@@ -1413,6 +1413,23 @@
       "height": 4000,
       "date_added": "2026-12-14T18:18:52Z",
       "sha256": "a185389655fc2b251c32a6e662aaf07345a53fd6f3a2a09205219b910a21f7b4"
+    },
+    {
+      "id": "alkafeel_31690",
+      "title": "العتبة الحسينية المقدسة",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/869da7fb-44df-4ab0-a2e4-3216bdb56224.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/869da7fb-44df-4ab0-a2e4-3216bdb56224.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/869da7fb-44df-4ab0-a2e4-3216bdb56224.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 5393,
+      "height": 3595,
+      "date_added": "2026-12-16T13:53:04Z",
+      "sha256": "374e5bf12f712563e9ebe01b7692b480fbd779710ed1f3d039630c78a109da09"
     }
   ]
 }
