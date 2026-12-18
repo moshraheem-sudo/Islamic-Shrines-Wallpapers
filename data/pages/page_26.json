@@ -1,8 +1,8 @@
 {
   "page": 26,
   "per_page": 50,
-  "total_pages": 26,
-  "total_items": 1297,
+  "total_pages": 27,
+  "total_items": 1306,
   "items": [
     {
       "id": "alkafeel_31362",
@@ -802,6 +802,57 @@
       "height": 4000,
       "date_added": "2026-12-17T09:07:44Z",
       "sha256": "b36b84ae989e4f4a76e4d09be3a8858b77a11bb4b7c0e6751a11b49c7c586d54"
+    },
+    {
+      "id": "alkafeel_31843",
+      "title": "Prière et paix sur Mohammed et sur sa lignée vertueuse",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/0071cfe9-8b66-4b23-9f22-ece3f6164616.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/0071cfe9-8b66-4b23-9f22-ece3f6164616.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/0071cfe9-8b66-4b23-9f22-ece3f6164616.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 6000,
+      "height": 4000,
+      "date_added": "2026-12-18T09:02:14Z",
+      "sha256": "e59471e1b9c6e3a12347ae8712b41ba5eb679e8f9337ca29a83d8d6ebe068322"
+    },
+    {
+      "id": "alkafeel_31834",
+      "title": "وسط أجواء ايمانية.. زائرو مرقد ابي الفضل العباس ع يحيون ليلة الجمعة المصادف 7 رجب 1448ه",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/c3add5da-149a-42b8-b810-4fd8bbfcec27.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/c3add5da-149a-42b8-b810-4fd8bbfcec27.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/c3add5da-149a-42b8-b810-4fd8bbfcec27.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 6000,
+      "height": 4000,
+      "date_added": "2026-12-18T09:02:14Z",
+      "sha256": "546a48b2fd28d1b8e5e768239ccc2c7540b3f98fec58aa0e9eb3105a720abde4"
+    },
+    {
+      "id": "alkafeel_31829",
+      "title": "وسط أجواء ايمانية.. زائرو مرقد ابي الفضل العباس ع يحيون ليلة الجمعة المصادف 7 رجب 1448ه",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/cb80790a-3f3d-45a4-8fd5-e9fbe7406876.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/cb80790a-3f3d-45a4-8fd5-e9fbe7406876.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/cb80790a-3f3d-45a4-8fd5-e9fbe7406876.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 4888,
+      "height": 3259,
+      "date_added": "2026-12-18T09:02:14Z",
+      "sha256": "941e02f4da92ed6e43194f961953842c5879ac1e2dfe6b517f6b97dd986ed844"
     }
   ]
 }
