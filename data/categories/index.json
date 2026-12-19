@@ -4,7 +4,7 @@
     {
       "category": "العتبة العلوية المقدسة",
       "slug": "alawi",
-      "count": 228,
+      "count": 240,
       "file": "categories/alawi.json"
     },
     {
@@ -22,13 +22,13 @@
     {
       "category": "العتبة العباسية المقدسة",
       "slug": "abbasi",
-      "count": 146,
+      "count": 150,
       "file": "categories/abbasi.json"
     },
     {
       "category": "العتبة الحسينية المقدسة",
       "slug": "hussaini",
-      "count": 85,
+      "count": 87,
       "file": "categories/hussaini.json"
     },
     {
