@@ -1,7 +1,7 @@
 {
   "category": "العتبة الحسينية المقدسة",
   "slug": "hussaini",
-  "total_items": 87,
+  "total_items": 88,
   "items": [
     {
       "id": "alkafeel_30950",
@@ -1481,6 +1481,23 @@
       "height": 4720,
       "date_added": "2026-12-19T08:49:53Z",
       "sha256": "36072a29f05babe069148c6a6f68be92d76fcc77cdb6c640cb06d60a99f25264"
+    },
+    {
+      "id": "alkafeel_31967",
+      "title": "«حين يكتسي الأفق بلون الذهب… يبقى الحسين قبلة العاشقين»   العراق – كربلاء المقدسة . 10 رجب 1448 هـ (19 كانون الأول 202",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/5902a380-631d-434f-9313-541d3204f4b7.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/5902a380-631d-434f-9313-541d3204f4b7.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/5902a380-631d-434f-9313-541d3204f4b7.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 6000,
+      "height": 4000,
+      "date_added": "2026-12-22T09:45:28Z",
+      "sha256": "90fa621d36d1183f637422eb6fff9bc9e808d2c7d8d75bd85c1867c837e4862d"
     }
   ]
 }
