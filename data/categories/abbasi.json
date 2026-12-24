@@ -1,7 +1,7 @@
 {
   "category": "العتبة العباسية المقدسة",
   "slug": "abbasi",
-  "total_items": 158,
+  "total_items": 159,
   "items": [
     {
       "id": "alkafeel_30986",
@@ -2688,6 +2688,23 @@
       "height": 4480,
       "date_added": "2026-12-22T09:45:28Z",
       "sha256": "27496bad71b1c72b3089635560efc53caab083ff7dd3b5a0adbf7f806f2b2a66"
+    },
+    {
+      "id": "alkafeel_32097",
+      "title": "قمرٌ منير",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/00a7c464-b58a-43dc-ae86-a75f46c138de.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/00a7c464-b58a-43dc-ae86-a75f46c138de.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/00a7c464-b58a-43dc-ae86-a75f46c138de.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 6000,
+      "height": 4000,
+      "date_added": "2026-12-24T09:43:36Z",
+      "sha256": "017d5b8562978ef4e999a9757aec222d7939fb362beae657b71fea5b93355b6b"
     }
   ]
 }
