@@ -1,7 +1,7 @@
 {
   "category": "العتبة العباسية المقدسة",
   "slug": "abbasi",
-  "total_items": 176,
+  "total_items": 179,
   "items": [
     {
       "id": "alkafeel_30986",
@@ -2994,6 +2994,57 @@
       "height": 1536,
       "date_added": "2026-12-29T10:19:57Z",
       "sha256": "ced3bad82ccdb335d17fa669d8f7d1920ec81ed96d84786a6188fa95aab5a9cc"
+    },
+    {
+      "id": "alkafeel_32335",
+      "title": "حين ترفرف الراياتُ الحمراء، تُحلّق الأرواحُ شوقًا إلى كربلاء، حيث تسكن القلوبُ قبل أن تبلغها الخطى",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/f6ab60f4-56e6-4a76-ae8b-7b26decf6ca6.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/f6ab60f4-56e6-4a76-ae8b-7b26decf6ca6.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/f6ab60f4-56e6-4a76-ae8b-7b26decf6ca6.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 3048,
+      "height": 1456,
+      "date_added": "2026-12-30T10:10:55Z",
+      "sha256": "822895fb67e2f499286c5b35d483d5de056c147d9a6dd4e5d04c3a7e264e1b4f"
+    },
+    {
+      "id": "alkafeel_32334",
+      "title": "لم تكن كربلاء مجرّد زمان ومكان، بل هي نبضٌ يسري في الأرواح إلى الأبد",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/4577bac3-924d-437f-96e0-48f1fd1e0854.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/4577bac3-924d-437f-96e0-48f1fd1e0854.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/4577bac3-924d-437f-96e0-48f1fd1e0854.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 12000,
+      "height": 6000,
+      "date_added": "2026-12-30T10:10:55Z",
+      "sha256": "4d65fc63853a44987b913021e0cf04d5440e2aed48f8b6d488f54e6a1ab7a311"
+    },
+    {
+      "id": "alkafeel_32329",
+      "title": "السلام عليك ياقمر بني هاشم /مرقد ابا الفضل العباس عليه السلام /كربلاء/العراق",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/f6d03397-d2f1-4a66-8a98-6301caea73cd.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/f6d03397-d2f1-4a66-8a98-6301caea73cd.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/f6d03397-d2f1-4a66-8a98-6301caea73cd.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 1038,
+      "height": 959,
+      "date_added": "2026-12-30T10:10:55Z",
+      "sha256": "b53557e0217dc9aaec81cab24c64c38d818fc3d1048d2c4b3186ad906e451cae"
     }
   ]
 }
