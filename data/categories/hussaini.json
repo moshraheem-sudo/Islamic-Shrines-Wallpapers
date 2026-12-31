@@ -1,7 +1,7 @@
 {
   "category": "العتبة الحسينية المقدسة",
   "slug": "hussaini",
-  "total_items": 89,
+  "total_items": 90,
   "items": [
     {
       "id": "alkafeel_30950",
@@ -1515,6 +1515,23 @@
       "height": 2168,
       "date_added": "2026-12-28T10:43:12Z",
       "sha256": "9f99fd42cce8f2810355c8322b96b4b8d01c12369bc4c1cd61c93f75d1fdd1c3"
+    },
+    {
+      "id": "alkafeel_32382",
+      "title": "تُحلّق الطيور قرب منارة الحسين، حيث تعانق الراية عنان السماء، وكأنّ للحرية في حضرة الحسين معنى آخر؛ هنا ترتفع الراية، وتسمو الأرواح، ويبقى الحسين عنواناً لا يغيب   .. كربلاء / العتبة الحسينية",
+      "category": "العتبة الحسينية المقدسة",
+      "shrine": "مرقد الإمام الحسين بن علي (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/ad115705-3e07-49da-9de0-8fd528bd2a92.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/ad115705-3e07-49da-9de0-8fd528bd2a92.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/ad115705-3e07-49da-9de0-8fd528bd2a92.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/2?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 7429,
+      "height": 4530,
+      "date_added": "2026-12-31T10:02:01Z",
+      "sha256": "4df6a7015f283016372475bfc78a92d09a2dd72b003b136592e6030ef9ab4bea"
     }
   ]
 }

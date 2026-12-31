@@ -1,7 +1,7 @@
 {
   "category": "العتبة العباسية المقدسة",
   "slug": "abbasi",
-  "total_items": 179,
+  "total_items": 180,
   "items": [
     {
       "id": "alkafeel_30986",
@@ -3045,6 +3045,23 @@
       "height": 959,
       "date_added": "2026-12-30T10:10:55Z",
       "sha256": "b53557e0217dc9aaec81cab24c64c38d818fc3d1048d2c4b3186ad906e451cae"
+    },
+    {
+      "id": "alkafeel_32383",
+      "title": "كأنّ هذا الحمام يحمل رسائل المشتاقين، يمشي على صراطٍ من خشوعٍ وسماءٍ تمطر طمأنينة.العتبة العباسية المقدسة",
+      "category": "العتبة العباسية المقدسة",
+      "shrine": "مرقد أبي الفضل العباس (ع) - كربلاء المقدسة",
+      "image_url": "https://main.pictures.alkafeel.net/storage/photos/434fcda1-6b67-446f-9bb0-a9a79eb4578d.jpg",
+      "thumbnail_url": "https://main.pictures.alkafeel.net/storage/photos/462/434fcda1-6b67-446f-9bb0-a9a79eb4578d.jpg",
+      "original_url": "https://main.pictures.alkafeel.net/storage/photos/434fcda1-6b67-446f-9bb0-a9a79eb4578d.jpg",
+      "source_name": "شبكة الكفيل العالمية (معرض الصور الرسمي)",
+      "source_page": "https://pic.alkafeel.net/sections/1?lang=ar",
+      "license": "جميع الحقوق محفوظة للعتبة العباسية المقدسة - الاستخدام الشخصي والدعوي غير التجاري",
+      "file_size": 0,
+      "width": 4997,
+      "height": 3230,
+      "date_added": "2026-12-31T10:02:01Z",
+      "sha256": "2cf9dedcb9c66ff6a1e78b0535a662cd1c6cbd1c8994e1b6791fa83e3f5193ad"
     }
   ]
 }
